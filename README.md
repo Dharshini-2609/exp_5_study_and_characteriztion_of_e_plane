@@ -1,5 +1,3 @@
-# exp_5_study_characteriztion_of_e_plane
-
 # Experiment 5 — Study and Characterization of E-Plane Tee
 
 ---
@@ -54,11 +52,44 @@ The two main-guide arms are symmetrical with respect to the auxiliary arm. If po
 ---
 
 ## Observation
+**Operating Frequency:** $9.45\text{ GHz}$
 
-*(Include your own table relevant to the experiment.)*
-
+**Reference Power (Direct Connection without E-Plane Tee):** $P_{\text{ref}} = 0\text{ dB}$ (or Initial Attenuator Setting $A_1 = 38.0\text{ dB}$)
 
 ---
+
+#### Table 1: Power Distribution & Coupling Characteristics (Input at E-Arm, Port 3)
+
+| Input Port | Output Port | Terminated Port | Attenuator Reading $A_2$ (dB) | Power Received  (dB) | Coupling / Attenuation (A_1 - A_2) (dB) | Theoretical Value (dB) |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Port 3 (E-arm)** | Port 1 (Collinear 1) | Port 2 (Matched Load) | 34.8 | -3.2 | 3.2 | 3.0 |
+| **Port 3 (E-arm)** | Port 2 (Collinear 2) | Port 1 (Matched Load) | 34.7 | -3.3 | 3.3 | 3.0 |
+
+---
+
+#### Table 2: Isolation and Cross-Coupling Measurements
+
+| Input Port | Output Port | Terminated Port | Attenuator Reading (dB) | Power Received  (dB) | Isolation / Attenuation  (dB) |
+| --- | --- | --- | --- | --- | --- |
+| **Port 1** | Port 2 | Port 3 (Matched Load) | 35.9| -2.1 | 2.1 |
+| **Port 1** | Port 3 (E-arm) | Port 2 (Matched Load) | 34.8 | -3.2 | 3.2 |
+| **Port 2** | Port 3 (E-arm) | Port 1 (Matched Load) | 34.7 | -3.3 | 3.3 |
+
+---
+
+#### Table 3: VSWR Measurements at Each Port
+
+| Port Under Test | Remaining Ports Terminated In | Voltage Maximum  (V) | Voltage Minimum (db) | Measured VSWR (db) |
+| --- | --- | --- | --- | --- |
+| **Port 1 (Collinear Arm 1)** | Ports 2 & 3 (Matched Loads) | 1.42 | 1.00| 1.42 |
+| **Port 2 (Collinear Arm 2)** | Ports 1 & 3 (Matched Loads) | 1.44 |1.00 | 1.44 |
+| **Port 3 (E-Plane Arm)** | Ports 1 & 2 (Matched Loads) | 1.76 | 1.00 | 1.76 |
+
+
+## Calculation
+
+<img width="1280" height="735" alt="WhatsApp Image 2026-12-12 at 09 02 59" src="https://github.com/user-attachments/assets/6af93caf-17b1-451a-94e5-2438bc8ce05c" />
+
 
 ## Precautions
 
